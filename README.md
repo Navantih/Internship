@@ -1,2 +1,1 @@
-# Internship
-XAI
+Explainable AI (XAI)
